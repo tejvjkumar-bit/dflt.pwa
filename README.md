@@ -1,4 +1,4 @@
-# dflt.pwa
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
